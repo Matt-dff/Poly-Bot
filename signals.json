@@ -1,0 +1,90 @@
+[
+  {
+    "condition_id": "0x4750af85df5244a7e65452f5c0ce802f52f4ce47e10993c10e307d97623b688e",
+    "question": "Will Solana reach $90 April 20-26?",
+    "category": "crypto",
+    "action": "BUY_YES",
+    "size_multiplier": 1.0,
+    "kelly_fraction": 0.25,
+    "avg_confidence": 0.72,
+    "avg_p_win": 0.615,
+    "suggested_entry": 0.37,
+    "exit_target": 0.5655,
+    "volume_exit_multiplier": 3.0,
+    "expected_move": 0.23,
+    "agents": [
+      {
+        "agent": "arbitrage",
+        "action": "BUY_YES",
+        "confidence": 0.72,
+        "p_win": 0.55,
+        "reasoning": "SOL at $86.31, needs 4.3% gain in 73.9h, historically feasible volatility",
+        "suggested_entry": 0.37,
+        "true_probability": 0.55
+      },
+      {
+        "agent": "convergence",
+        "action": "BUY_YES",
+        "confidence": 0.72,
+        "p_win": 0.68,
+        "reasoning": "SOL at $86.31 needs 4.3% gain in 73h, strong timeframe for momentum",
+        "suggested_entry": 0.37,
+        "true_probability": 0.65
+      },
+      {
+        "agent": "whale_copy",
+        "action": "SKIP",
+        "confidence": 0.0,
+        "p_win": 0.5,
+        "reasoning": "No specialist whale data available for this category",
+        "suggested_entry": 0.0,
+        "true_probability": 0.5
+      }
+    ],
+    "four_checks_passed": 3
+  },
+  {
+    "condition_id": "0x5ca44e04057e772c291202e6121572ae68ed46ac7d6e7d281ad889e89a2863b5",
+    "question": "Will the price of Solana be above $100 on April 27?",
+    "category": "crypto",
+    "action": "BUY_YES",
+    "size_multiplier": 0.5,
+    "kelly_fraction": 0.25,
+    "avg_confidence": 0.72,
+    "avg_p_win": 0.68,
+    "suggested_entry": 0.03,
+    "exit_target": 0.557,
+    "volume_exit_multiplier": 3.0,
+    "expected_move": 0.62,
+    "agents": [
+      {
+        "agent": "arbitrage",
+        "action": "SKIP",
+        "confidence": 0.65,
+        "p_win": 0.15,
+        "reasoning": "SOL at $86, needs 16% gain in 3.6 days - unlikely but gap insufficient",
+        "suggested_entry": 0.12,
+        "true_probability": 0.15
+      },
+      {
+        "agent": "convergence",
+        "action": "BUY_YES",
+        "confidence": 0.72,
+        "p_win": 0.68,
+        "reasoning": "SOL $86 to $100 is 16% gain in 86h, strong crypto momentum likely",
+        "suggested_entry": 0.05,
+        "true_probability": 0.65
+      },
+      {
+        "agent": "whale_copy",
+        "action": "SKIP",
+        "confidence": 0.0,
+        "p_win": 0.5,
+        "reasoning": "No specialist wallet data available for analysis",
+        "suggested_entry": 0.0,
+        "true_probability": 0.5
+      }
+    ],
+    "four_checks_passed": 2
+  }
+]
